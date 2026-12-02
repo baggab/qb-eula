@@ -1,17 +1,17 @@
 # End User License Agreement (EULA)
 
-**\[APP NAME\]** – Web, iOS and Android
+**Qb** – Web, iOS and Android
 
-**Effective date:** \[DATE\]\
-**Last updated:** \[DATE\]
+**Effective date:** 12.02.2026
+**Last updated:** 12.02.2026
 
 > **Template notice:** Replace every item in \[BRACKETS\] with your own details. This template is a starting point, not legal advice. Have a qualified lawyer in your jurisdiction review it before publishing.
 
 ## 1. Introduction and Acceptance
 
-This End User License Agreement ("**Agreement**" or "**EULA**") is a legally binding agreement between you ("**you**" or "**User**") and **\[COMPANY LEGAL NAME\]**, a company registered in \[COUNTRY/STATE\], with its registered address at \[ADDRESS\] ("**Company**", "**we**", "**us**" or "**our**").
+This End User License Agreement ("**Agreement**" or "**EULA**") is a legally binding agreement between you ("**you**" or "**User**") and **\[COMPANY LEGAL NAME\]**, a company registered in Serbia, with its registered address at \[ADDRESS\] ("**Company**", "**we**", "**us**" or "**our**").
 
-This Agreement governs your use of the **\[APP NAME\]** inventory management application, including its web version, its iOS and Android mobile versions, and all related updates, features, content, documentation and services (together, the "**App**").
+This Agreement governs your use of the **Qb** inventory/rent management application, including its web version, its iOS and Android mobile versions, and all related updates, features, content, documentation and services (together, the "**App**").
 
 By downloading, installing, accessing or using the App, or by clicking "I Agree" or a similar button, you confirm that you have read, understood and agree to be bound by this Agreement and our Privacy Policy. If you do not agree, do not download, install or use the App.
 
@@ -91,9 +91,9 @@ We may offer a free trial or introductory price. Unless you cancel before the tr
 
 ### 6.6 How to cancel
 
-- **iOS:** Settings → \[your name\] → Subscriptions, select the Subscription and tap Cancel.
+- **iOS:** Settings → Qb → Subscriptions, select the Subscription and tap Cancel.
 - **Android:** Google Play Store → Profile → Payments and subscriptions → Subscriptions, select the Subscription and tap Cancel.
-- **Web:** Account Settings → Billing → Cancel Subscription, or contact \[SUPPORT EMAIL\].
+- **Web:** Account Settings → Billing → Cancel Subscription, or contact support@qb.ag.
 
 Deleting the App or your Account does **not** cancel a Subscription purchased through a Platform Provider. You must cancel through that Platform Provider. After cancellation, you keep access to paid features until the end of the period you already paid for.
 
@@ -104,7 +104,7 @@ We may change Subscription prices or plan features. We will give you advance not
 ### 6.8 Refunds
 
 - **Apple and Google purchases:** Refund requests must be made to the Platform Provider (for example, via reportaproblem.apple.com or Google Play order history). We cannot issue refunds for those purchases.
-- **Web purchases:** \[Describe your policy, e.g., "You may request a refund within \[14\] days of the initial purchase by contacting \[SUPPORT EMAIL\]. Renewal payments are non-refundable except where required by law."\]
+- **Web purchases:** \[Describe your policy, e.g., "You may request a refund within \[14\] days of the initial purchase by contacting support@qb.ag. Renewal payments are non-refundable except where required by law."\]
 - Except as required by law or stated above, all fees are non-refundable, and we do not provide refunds or credits for partial periods or unused features.
 - Consumers in the EU/EEA, UK and some other regions may have statutory withdrawal rights. By starting immediate access to digital content or services, you may lose your right of withdrawal, to the extent permitted by law, once performance has begun with your prior consent.
 
@@ -174,7 +174,7 @@ Your use of the App is also governed by our Privacy Policy at \[LINK\], which ex
 
 ## 12. Support and Maintenance
 
-We provide support via \[SUPPORT EMAIL / help center LINK\] during \[business hours/time zone\]. We will use reasonable efforts to respond but do not guarantee response times unless your plan says so. **As between you and Apple or Google, the Platform Provider has no obligation to furnish any maintenance or support services for the App.**
+We provide support via support@qb.ag / \[help center LINK\] during \[business hours/time zone\]. We will use reasonable efforts to respond but do not guarantee response times unless your plan says so. **As between you and Apple or Google, the Platform Provider has no obligation to furnish any maintenance or support services for the App.**
 
 ## 13. Intellectual Property and Feedback
 
@@ -182,7 +182,7 @@ We provide support via \[SUPPORT EMAIL / help center LINK\] during \[business ho
 
 13.2 If you submit suggestions, ideas or feedback, you grant us a perpetual, irrevocable, worldwide, royalty-free license to use them without obligation or attribution.
 
-13.3 **Copyright complaints.** If you believe content in the App infringes your copyright, send a notice to \[DESIGNATED AGENT EMAIL/ADDRESS\] including: identification of the work, identification of the infringing material and its location, your contact details, a good-faith statement, and a statement under penalty of perjury that the information is accurate and that you are the rights owner or authorized to act for them.
+13.3 **Copyright complaints.** If you believe content in the App infringes your copyright, send a notice to copyright@qb.ag/\[ADDRESS\] including: identification of the work, identification of the infringing material and its location, your contact details, a good-faith statement, and a statement under penalty of perjury that the information is accurate and that you are the rights owner or authorized to act for them.
 
 ## 14. Termination
 
@@ -216,7 +216,7 @@ You agree to defend, indemnify and hold harmless the Company and its affiliates,
 
 18.1 **Governing law.** This Agreement is governed by the laws of \[JURISDICTION\], without regard to conflict-of-law rules. If you are a consumer, you also keep the protection of mandatory consumer laws of the country where you live.
 
-18.2 **Informal resolution.** Before filing a claim, you agree to contact us at \[LEGAL EMAIL\] and try to resolve the dispute informally for at least \[30\] days.
+18.2 **Informal resolution.** Before filing a claim, you agree to contact us at claim@qb.ag and try to resolve the dispute informally for at least \[30\] days.
 
 18.3 **Venue / arbitration.** \[OPTION A – Courts: Any dispute will be resolved exclusively in the courts of \[CITY, COUNTRY\], and you consent to their jurisdiction.\] \[OPTION B – Arbitration (commonly used in the US): Disputes will be resolved by binding individual arbitration administered by \[AAA/JAMS/ICC\] under its rules, and you waive any right to a jury trial or to participate in a class action, except where prohibited by law. You may opt out within 30 days of first accepting this Agreement by emailing \[LEGAL EMAIL\].\]
 
@@ -248,7 +248,7 @@ h. You must comply with applicable third-party terms of agreement when using the
 
 i. Apple and its subsidiaries are third-party beneficiaries of this Agreement. Upon your acceptance, Apple will have the right (and will be deemed to have accepted the right) to enforce this Agreement against you as a third-party beneficiary.
 
-j. Questions, complaints or claims about the App may be directed to: \[COMPANY NAME, ADDRESS, EMAIL, PHONE\].
+j. Questions, complaints or claims about the App may be directed to: \[COMPANY NAME, ADDRESS, support@qb.ag, PHONE\].
 
 ### 19.2 Google Play (Android users)
 
@@ -298,9 +298,9 @@ We may update this Agreement from time to time. If we make material changes, we 
 
 **\[COMPANY LEGAL NAME\]**\
 &#91;REGISTERED ADDRESS\]\
-Email (support): \[SUPPORT EMAIL\]\
-Email (legal): \[LEGAL EMAIL\]\
-Website: \[WEBSITE URL\]\
+Email (support): support@qb.ag
+Email (legal): legal@qb.ag
+Website: https://qb.ag
 Company registration no.: \[NUMBER\] | VAT/Tax ID: \[NUMBER, if applicable\]
 
 ---
